@@ -17,7 +17,7 @@ For each subject and each gene, the burden of rare variants in that gene can be 
 ## --inputnet option
 Now suppose you want to apply network propagation to this input. You'll need a network structure. Your network must also be stored in a long text file with three columns: the first two columns include pairs on nodes (genes), while the third represents the value of the edge between a given pair of nodes. Pass the path and name of this text file with the --inputnet option. This is required.
 ## --scope option
-You can see three examples of networks in the `examples` folder: 
+You can see three examples of networks in the `example-files` compressed folder attached to the v1.0 release: 
 * the hippocampus-specific gene interaction network from Greene et al.;
 * the human protein-protein interaction network from the STRING database;
 * the Human Reference Interactome (HuRI). 
