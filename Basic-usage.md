@@ -21,4 +21,4 @@ You can see three examples of networks in the `examples` folder:
 * the hippocampus-specific gene interaction network from Greene et al.;
 * the human protein-protein interaction network from the STRING database;
 * the Human Reference Interactome (HuRI). 
-Each network utilises a difference naming convention for genes or proteins. This is why you are also required to tell the programme how to interpret the gene/protein names in the file, so that it can correctly map them to their HGNC counterpart. Pass either `entrezgene`, 'ensembl.gene', or 'ensembl.protein' with the --scope option. This is required.
+Each network utilises a difference naming convention for genes or proteins. This is why you are also required to tell the programme how to interpret the gene/protein names in the file, so that it can correctly map them to their HGNC counterpart. Pass either `entrezgene`, `ensembl.gene`, or `ensembl.protein` with the --scope option. This is required.
