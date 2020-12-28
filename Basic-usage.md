@@ -9,7 +9,7 @@ All you need to do is to call:
 
 `python RunNetworkSmoothingParser.py` followed by your flags, or options, of interest.
 
-## Basic options
+# Basic options
 ## --geneburden option
 Suppose you have a rectangular matrix, saved in a text file, representing the burden of rare genetic variants in a sample of subjects of interest. In this matrix, rows are subjects and columns are genes. The first column of your text file must be named `PTID` and contain the subject IDs. Pass the path and name of this text file with the --geneburden option. This is required.
 ## --typ option
